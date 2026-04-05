@@ -1,9 +1,9 @@
 node_modules/
 target/
 .env
-*.log
 dist/
 build/
+*.log
 .vscode/
 Clothes_Dataset/
 bin/
@@ -11,7 +11,6 @@ bin/
 *.tmp
 temp/
 out/
-bin/
 .gradle/
 .idea/
 *.class
