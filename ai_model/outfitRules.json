@@ -1,0 +1,54 @@
+{
+  "rules": [
+    {
+      "temperature": "Hot",
+      "weather": "Sunny",
+      "occasion": "Casual",
+      "recommendation": {
+        "top": ["T-shirt", "Tank Top"],
+        "bottom": ["Shorts", "Skirt"],
+        "shoes": ["Sandals", "Sneakers"]
+      }
+    },
+    {
+      "temperature": "Hot",
+      "weather": "Sunny",
+      "occasion": "Formal",
+      "recommendation": {
+        "top": ["Light Button-up Shirt"],
+        "bottom": ["Linen Trousers", "Dress Pants"],
+        "shoes": ["Loafers", "Dress Shoes"]
+      }
+    },
+    {
+      "temperature": "Cold",
+      "weather": "Snowy",
+      "occasion": "Casual",
+      "recommendation": {
+        "top": ["Sweater", "Thermal Shirt", "Heavy Jacket"],
+        "bottom": ["Thick Jeans", "Snow Pants"],
+        "shoes": ["Winter Boots"]
+      }
+    },
+    {
+      "temperature": "Mild",
+      "weather": "Rainy",
+      "occasion": "Casual",
+      "recommendation": {
+        "top": ["Long-sleeve Shirt", "Raincoat"],
+        "bottom": ["Jeans", "Water-resistant Trousers"],
+        "shoes": ["Rain Boots", "Waterproof Shoes"]
+      }
+    },
+    {
+      "temperature": "Mild",
+      "weather": "Clear",
+      "occasion": "Party",
+      "recommendation": {
+        "top": ["Stylish Blouse", "Polo Shirt", "Dress Shirt"],
+        "bottom": ["Chinos", "Dark Jeans"],
+        "shoes": ["Dress Boots", "Elegant Heels", "Clean Sneakers"]
+      }
+    }
+  ]
+}

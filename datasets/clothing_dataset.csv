@@ -1,0 +1,24 @@
+name,category,weatherType,itemType,imageUrl
+White T-shirt,Summer Wear,Sunny,TOP,https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=400
+Blue Shorts,Summer Wear,Sunny,BOTTOM,https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=400
+Flip Flops,Summer Wear,Sunny,FOOTWEAR,https://images.unsplash.com/photo-1562183241-b937e95585b6?q=80&w=400
+Cotton Shirt,Summer Wear,Sunny,TOP,https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=400
+Linen Trousers,Summer Wear,Sunny,BOTTOM,https://images.unsplash.com/photo-1624373003854-47730fe7155a?q=80&w=400
+Sandals,Summer Wear,Sunny,FOOTWEAR,https://images.unsplash.com/photo-1603487742131-416079991794?q=80&w=400
+Denim Jacket,Casual Wear,Cloudy,TOP,https://images.unsplash.com/photo-1576871333020-2029b8f5c5d0?q=80&w=400
+Black Jeans,Casual Wear,Cloudy,BOTTOM,https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=400
+White Sneakers,Casual Wear,Cloudy,FOOTWEAR,https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=400
+Polo Shirt,Casual Wear,Cloudy,TOP,https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=400
+Chinos,Casual Wear,Cloudy,BOTTOM,https://images.unsplash.com/photo-1473966968600-fa804b86962f?q=80&w=400
+Casual Shoes,Casual Wear,Cloudy,FOOTWEAR,https://images.unsplash.com/photo-1525966222134-fcfa99bafb73?q=80&w=400
+Heavy Jacket,Winter Wear,Cold,TOP,https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?q=80&w=400
+Woolen Trousers,Winter Wear,Cold,BOTTOM,https://images.unsplash.com/photo-1624373003854-47730fe7155a?q=80&w=400
+Winter Boots,Winter Wear,Cold,FOOTWEAR,https://images.unsplash.com/photo-1608256246200-53e635b5b65f?q=80&w=400
+Hoodie,Winter Wear,Cold,TOP,https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=400
+Thermal Leggings,Winter Wear,Cold,BOTTOM,https://images.unsplash.com/photo-1506629082955-511b1aa562c8?q=80&w=400
+Leather Boots,Winter Wear,Cold,FOOTWEAR,https://images.unsplash.com/photo-1605733513282-dc8f8247077e?q=80&w=400
+Raincoat,Rain Wear,Rain,TOP,https://images.unsplash.com/photo-1555529733-0e670260f2de?q=80&w=400
+Waterproof Trousers,Rain Wear,Rain,BOTTOM,https://images.unsplash.com/photo-1511191988486-1028b295c3df?q=80&w=400
+Rain Boots,Rain Wear,Rain,FOOTWEAR,https://images.unsplash.com/photo-1541591047357-3a94867dd115?q=80&w=400
+Waterproof Jacket,Rain Wear,Rain,TOP,https://images.unsplash.com/photo-1604644401890-0bd678c83788?q=80&w=400
+Gum Boots,Rain Wear,Rain,FOOTWEAR,https://images.unsplash.com/photo-1541591047357-3a94867dd115?q=80&w=400

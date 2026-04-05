@@ -1,0 +1,6 @@
+id,product_name,category,price,weather_type,image_url
+1,Cotton T-Shirt,Top,20.0,Hot,http://example.com/tshirt.jpg
+2,Woolen Sweater,Top,45.0,Cold,http://example.com/sweater.jpg
+3,Raincoat,Outerwear,60.0,Rain,http://example.com/raincoat.jpg
+4,Summer Shorts,Bottom,25.0,Hot,http://example.com/shorts.jpg
+5,Denim Jeans,Bottom,40.0,Cold,http://example.com/jeans.jpg

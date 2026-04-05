@@ -1,0 +1,27 @@
+﻿node.exe : npm error 
+Missing script: "dev"
+At C:\nvm4w\nodejs\npm.ps1
+:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (n  
+  pm error Missing scri   
+ pt: "dev":String) [],    
+ RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+npm error
+npm error To see a list 
+of scripts, run:
+npm error   npm run
+npm error A complete log 
+of this run can be found 
+in: C:\Users\aradh\AppData
+\Local\npm-cache\_logs\202
+6-04-04T02_49_25_870Z-debu
+g-0.log

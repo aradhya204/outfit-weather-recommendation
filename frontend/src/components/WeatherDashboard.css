@@ -1,0 +1,254 @@
+/* WeatherDashboard.css - Premium Update */
+.weather-dashboard {
+    padding: 30px;
+    background: linear-gradient(145deg, #ffffff, #f0f4f8);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.search-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-section h2 {
+    font-size: 28px;
+    color: #1a202c;
+    margin-bottom: 8px;
+}
+
+.search-section p {
+    color: #718096;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.city-input {
+    padding: 12px 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px 0 0 12px;
+    font-size: 16px;
+    width: 300px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.city-input:focus {
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.15);
+}
+
+.search-btn {
+    padding: 12px 25px;
+    background-color: #2b6cb0;
+    color: white;
+    border: none;
+    border-radius: 0 12px 12px 0;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 160px;
+}
+
+.search-btn:hover {
+    background-color: #2c5282;
+    transform: translateY(-1px);
+}
+
+/* AI Weather Bar */
+.weather-summary-bar {
+    background: #1a202c;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.weather-main-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.weather-city {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.weather-temp {
+    font-size: 32px;
+    font-weight: 800;
+    color: #63b3ed;
+}
+
+.weather-condition {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #cbd5e0;
+}
+
+.ai-reason {
+    text-align: right;
+    max-width: 40%;
+}
+
+.ai-badge {
+    background: linear-gradient(90deg, #4299e1, #9f7aea);
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.ai-reason p {
+    font-size: 14px;
+    font-style: italic;
+    color: #e2e8f0;
+    line-height: 1.4;
+}
+
+/* Outfit Combination Grid */
+.outfit-combination-section h3 {
+    font-size: 22px;
+    color: #2d3748;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.outfit-set-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.outfit-card-enhanced {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #edf2f7;
+    position: relative;
+}
+
+.outfit-card-enhanced:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.outfit-type-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255,255,255,0.9);
+    padding: 2px 10px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #4a5568;
+    z-index: 2;
+}
+
+.outfit-card-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.outfit-card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.outfit-card-body h4 {
+    font-size: 18px;
+    color: #1a202c;
+    margin-bottom: 5px;
+}
+
+.outfit-card-body p {
+    color: #4a5568;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* More Options Section */
+.more-options-section h4 {
+    color: #718096;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.options-scroll {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.small-option-card {
+    flex: 0 0 120px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #edf2f7;
+}
+
+.small-option-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.small-option-card span {
+    font-size: 12px;
+    text-align: center;
+    color: #4a5568;
+}
+
+/* Loading Spinner */
+.spinner-small {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-top: 3px solid white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.error-msg {
+    color: #e53e3e;
+    text-align: center;
+    background: #fff5f5;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
